@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MoveNet Pose Tracking</string>
+    <string name="camera_permission_required">Camera permission is required for pose tracking</string>
+    <string name="inference_time">Inference: %d ms</string>
+    <string name="fps">FPS: %.1f</string>
+</resources>
+
